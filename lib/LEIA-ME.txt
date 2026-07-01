@@ -1,0 +1,8 @@
+Baixe o driver JDBC do MySQL (mysql-connector-j-X.X.X.jar) em:
+https://dev.mysql.com/downloads/connector/j/
+
+Coloque o arquivo .jar baixado nesta pasta (lib/) e renomeie para:
+mysql-connector-j.jar
+
+Isso é necessário porque o arquivo .classpath do projeto já espera
+o jar com esse nome exato nesse caminho.
